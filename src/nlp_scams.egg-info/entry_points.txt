@@ -1,0 +1,2 @@
+[console_scripts]
+scam-pipeline = nlp_scams.cli:app

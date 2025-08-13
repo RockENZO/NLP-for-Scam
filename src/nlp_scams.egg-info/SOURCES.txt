@@ -1,0 +1,15 @@
+README.MD
+README.md
+pyproject.toml
+src/nlp_scams/__init__.py
+src/nlp_scams/cli.py
+src/nlp_scams/data.py
+src/nlp_scams/evaluate.py
+src/nlp_scams/model.py
+src/nlp_scams/preprocess.py
+src/nlp_scams.egg-info/PKG-INFO
+src/nlp_scams.egg-info/SOURCES.txt
+src/nlp_scams.egg-info/dependency_links.txt
+src/nlp_scams.egg-info/entry_points.txt
+src/nlp_scams.egg-info/requires.txt
+src/nlp_scams.egg-info/top_level.txt
